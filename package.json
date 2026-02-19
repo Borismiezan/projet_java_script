@@ -1,0 +1,11 @@
+{
+  "name": "projet-js-utils",
+  "version": "1.0.0",
+  "description": "Petites fonctions utilitaires en JavaScript (chaînes, tableaux, math).",
+  "main": "examples/demo.js",
+  "scripts": {
+    "start": "node examples/demo.js"
+  },
+  "author": "",
+  "license": "MIT"
+}
